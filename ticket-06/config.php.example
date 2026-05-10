@@ -1,0 +1,11 @@
+<?php
+// Параметры подключения к MySQL/MariaDB.
+// Скопируйте этот файл в config.php и при необходимости измените.
+
+return [
+    'db_host' => '127.0.0.1',
+    'db_port' => 3306,
+    'db_name' => 'ticket_06',
+    'db_user' => 'root',
+    'db_pass' => '',
+];
